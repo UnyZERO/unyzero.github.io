@@ -7,7 +7,7 @@
 :root{--bg:#050507;--p:rgba(16,16,22,.74);--tx:#f2f2f6;--mu:#a2a2b3;--rd:#e11d3a;--ln:rgba(255,255,255,.14);--logo:url(assets/logo-wide.png);--hero:url(assets/profile.jpg);--cut:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);--fh:Orbitron,'Chakra Petch',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--bg);overflow-x:hidden}
 body{color:var(--tx);font:17px/1.65 'Chakra Petch','Noto Sans Sinhala','Iskoola Pota',system-ui,sans-serif;overflow-x:hidden;width:100%;position:relative;-webkit-font-smoothing:antialiased;cursor:url(assets/cursor.svg) 3 2,auto}body.loading,body.lock{overflow:hidden}
-a,button,.cd,[data-o],input[type=range]{cursor:url(assets/cursor-hand.svg) 12 3,pointer}
+a,button,.cd,[data-o],input[type=range]{cursor:url(assets/cursor-hand.svg) 13 2,pointer}
 a{color:inherit}img{max-width:100%;display:block}[id]{scroll-margin-top:80px}button{font-family:inherit}:focus-visible{outline:2px solid var(--rd);outline-offset:3px}
 #bg,#bg2{position:fixed;inset:-6%;z-index:-4;background:var(--hero) center/cover no-repeat;filter:blur(16px) brightness(.22);will-change:transform}
 #bg2{z-index:-3;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.028) 46px 47px);filter:none}
@@ -33,7 +33,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:c
 .ph{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%);background:var(--hero) center/cover;box-shadow:inset 0 0 0 2px #fff}
 .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(5,5,7,.7))}.ph i{position:absolute;z-index:2;width:7px;height:42%;background:linear-gradient(var(--rd),transparent);transform:skewX(-22deg);bottom:-4%;animation:sl 3s ease-in-out infinite}.ph i+i{right:14%;height:30%;animation-delay:.6s}.ph i:first-child{right:24%}
 @keyframes sl{50%{opacity:.35;transform:skewX(-22deg) translateY(-14px)}}
-.as{opacity:0}.go .as{animation:asm 1s cubic-bezier(.2,.9,.2,1) both;animation-delay:calc(var(--i,0)*80ms + .15s)}.go .nm.as,.nm .as{animation-name:asm}
+.as{opacity:0}.go .as{animation:asm 1s cubic-bezier(.2,.9,.2,1) both;animation-delay:calc(var(--i,0)*80ms + .15s)}
 @keyframes asm{from{opacity:0;transform:translate(var(--fx,0),var(--fy,60px)) rotate(var(--fr,0deg)) scale(.7)}to{opacity:1;transform:none}}
 .rv{opacity:0;transform:var(--t,translateY(44px));transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*90ms)}.rv.in{opacity:1;transform:none}
 .rv[data-r=l]{--t:translateX(-60px)}.rv[data-r=r]{--t:translateX(60px)}.rv[data-r=s]{--t:scale(.86)}
@@ -128,7 +128,7 @@ const U={
  mine:[{t:'Dou He-Shan',d:'Donghua reviews and edits',img:'drive:1XROqXnwD4XAPu8SMu9sfyAj4J_uu_-vs',link:'https://youtube.com/@DouHeShan'}],
  collab:[{t:'Ravindu Animations',d:'Collab on our projects',img:'drive:16stJjRs2KbvL66xgybjwOzOYI7TCETS_',link:'https://youtube.com/@RavinduAnimations'}],
  stats:[[120,'Video edits'],[40,'Thumbnails'],[3,'Sinhala sub projects'],[2,'Channels']], /* sample numbers */
- tools:[['assets/tools/capcut.svg','CapCut'],['assets/tools/pixellab.svg','Pixellab'],['assets/tools/claude.svg','Claude'],['assets/tools/gemini.svg','Gemini · Latest Version (Google AI Studio)']],
+ tools:[['assets/tools/capcut.png','CapCut'],['assets/tools/pixellab.png','Pixellab'],['assets/tools/claude.svg','Claude'],['assets/tools/gemini.svg','Gemini · Latest Version (Google AI Studio)']],
  explore:[['AI + Web Design',70],['Music Edits',35],['Motion Graphics',25]],
  up:[['In progress','Music edit series'],['In progress','Next Sinhala sub release'],['Planned','New web tools'],['Planned','New channel project']],
  skills:[['🎬','Video Editing','Main craft: cuts, pacing, effects and story.'],['🖼','Thumbnails','Different categories, each with its own style.'],['💬','Sinhala Subtitles','Handmade Quality Sinhala Subs for series and videos.'],['🌐','Web Design × AI','Ideas into live websites with AI as my builder.'],['🎵','Music Edits','Growing and improving with every edit.'],['🤝','Collaborations','Working with channels and creators.']]
