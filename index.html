@@ -56,7 +56,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:c
 .np{margin:18px auto 0;max-width:270px;padding:10px 22px;background:linear-gradient(100deg,rgba(225,29,58,.32),rgba(255,255,255,.07));box-shadow:inset 0 0 0 1px var(--ln);clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}.np h3{font:700 17px var(--fh)}.np p{color:var(--mu);font-size:14px}
 .fl{margin-bottom:12px;color:var(--mu)}
 .stt{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.stt div{padding:22px 16px;background:var(--p);clip-path:var(--cut);box-shadow:inset 0 0 0 1px var(--ln);text-align:center}.stt b{display:block;font:900 clamp(30px,5vw,48px) var(--fh);color:var(--rd)}.stt span{color:var(--mu);font-size:15px}
-.tl2{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;margin-top:44px}.tl2 span{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}.tl2 img{height:36px;width:36px;object-fit:contain}
+.tl2{display:flex;flex-wrap:wrap;gap:28px 44px;align-items:flex-start;margin-top:44px}.tl2 span{display:flex;flex-direction:column;align-items:center;gap:12px;font-weight:700;font-size:18px;text-align:center;width:112px}.tl2 img{height:70px;width:70px;object-fit:contain}
 .pr{margin-bottom:18px}.pr div{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}.bar{height:8px;background:rgba(255,255,255,.1);transform:skewX(-20deg);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rd),#fff);transition:width 1.6s cubic-bezier(.2,.8,.2,1) .3s}.rv.in .bar i{width:var(--w)}
 .up{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}.up .cd{padding:20px}.up em{font:600 12px var(--fh);font-style:normal;color:var(--rd);letter-spacing:.15em}.up h3{font:700 18px var(--fh);margin-top:8px}
 .ct{text-align:center}.ct h2{font:900 clamp(32px,8vw,92px)/1 var(--fh);margin-bottom:26px}.ct h2 em{font-style:normal;color:var(--rd)}.so{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}.so a,.so button{text-decoration:none;color:#fff;font:inherit;border:0;padding:12px 22px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px var(--ln);clip-path:var(--cut);transition:.3s;min-height:46px}.so a:hover,.so button:hover{background:rgba(255,255,255,.2);transform:translateY(-3px)}
@@ -77,6 +77,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:30px 20px calc(4
 .gn{display:inline-block;margin-top:7px;font:600 12px var(--fh);color:#fff;background:rgba(225,29,58,.22);box-shadow:inset 0 0 0 1px var(--rd);padding:3px 12px;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}
 .lbx{background:#0c0c11;padding:10px;clip-path:var(--cut);box-shadow:inset 0 0 0 1px var(--ln)}#lc{filter:drop-shadow(0 18px 50px rgba(0,0,0,.75))}.lbi{background:center/contain no-repeat #050507;max-height:72vh;position:relative}.lbi::after{content:"";position:absolute;inset:0}
 .lbc{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 4px 2px}.lbc h3{font:700 16px var(--fh);margin:0}.lbc small{color:var(--mu)}.mk{font:600 12px var(--fh);font-style:normal;padding:4px 12px;background:var(--rd);clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.lgd{display:flex;flex-wrap:wrap;gap:12px 28px;margin:-8px 0 28px;color:var(--mu);font-size:15px}.lgd span{display:flex;align-items:center;gap:10px}
 #toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--rd);padding:10px 20px;clip-path:var(--cut);z-index:120;opacity:0;transition:.3s;pointer-events:none}#toast.s{opacity:1;transform:translate(-50%,0)}
 #ld{position:fixed;inset:0;z-index:100;background:#030304;display:grid;place-items:center;clip-path:inset(0);transition:clip-path 1s cubic-bezier(.7,0,.2,1);overflow:hidden}.go #ld{clip-path:inset(0 0 100% 0);pointer-events:none}
 .lg{position:relative;width:min(360px,74vw);aspect-ratio:480/302;animation:lp 1.2s 1.3s}.lg i{position:absolute;left:0;top:calc(var(--n)*20%);width:100%;height:20.6%;background:var(--logo) 0 calc(var(--n)*25%)/100% 500% no-repeat;opacity:0;animation:si .8s cubic-bezier(.2,.9,.2,1) forwards;animation-delay:calc(var(--n)*.14s + .2s)}
@@ -84,7 +85,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:30px 20px calc(4
 .sw{position:absolute;left:-20%;width:140%;height:4px;background:var(--rd);box-shadow:0 0 18px var(--rd);transform:rotate(-24deg) translateX(-130%);animation:sw 1s 1.4s forwards}.sw+.sw{top:62%;animation-delay:1.6s}@keyframes sw{to{transform:rotate(-24deg) translateX(130%)}}
 .lt{position:absolute;bottom:14%;font:700 clamp(13px,3.2vw,18px) var(--fh);letter-spacing:.25em;color:var(--mu);opacity:0;animation:fi 1s 1.6s forwards;text-align:center;padding:0 20px}@keyframes fi{to{opacity:1}}
 @media(max-width:1000px){nav{display:none}.mb{display:grid;place-items:center}}
-@media(max-width:860px){.hero,.ab,.lgs{grid-template-columns:minmax(0,1fr)}.hero{padding-top:100px;gap:20px}.hero>div:first-child{display:contents}.eb{order:0}.nm{order:1}.tg{order:2;margin:0}.ph{order:3}.ld2{order:4;margin:0}.cta{order:5;display:grid;grid-template-columns:repeat(2,minmax(0,170px));justify-content:center;gap:10px;margin:0}.cta .bt{padding:10px 12px;font-size:14px;min-height:42px;text-align:center}.chs{order:6;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:430px;width:100%;margin:0 auto}.chs span{grid-column:span 2;text-align:center;font-size:12.5px;padding:8px 4px;line-height:1.25}.chs span:nth-child(4){grid-column:2/4}.chs span:nth-child(5){grid-column:4/6}.chs i{display:block;font-size:19px}.ph{max-width:420px}.nm{font-size:clamp(38px,13.4vw,90px)}#cg{display:none}body{font-size:16.5px}}
+@media(max-width:860px){.hero,.ab,.lgs{grid-template-columns:minmax(0,1fr)}.hero{padding-top:100px;gap:20px}.hero>div:first-child{display:contents}.eb{order:0}.nm{order:1}.tg{order:2;margin:0}.ph{order:3}.ld2{order:4;margin:0}.cta{order:5;display:grid;grid-template-columns:repeat(2,minmax(0,170px));justify-content:center;gap:10px;margin:0}.cta .bt{padding:10px 12px;font-size:14px;min-height:42px;text-align:center}.chs{order:6;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:430px;width:100%;margin:0 auto}.chs span{grid-column:span 2;text-align:center;font-size:12.5px;padding:8px 4px;line-height:1.25}.chs span:nth-child(4){grid-column:2/4}.chs span:nth-child(5){grid-column:4/6}.chs i{display:block;font-size:19px}.tl2{justify-content:center;gap:24px 28px}.tl2 span{width:96px;font-size:17px}.tl2 img{height:64px;width:64px}.ct .bt{padding:15px 52px}.so a,.so button{padding:8px 15px;font-size:14px;min-height:38px}.ph{max-width:420px}.nm{font-size:clamp(38px,13.4vw,90px)}#cg{display:none}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.as,.rv{opacity:1!important;transform:none!important}#ld{display:none}.bar i{width:var(--w)!important}}
 @media print{#bg,#bg2,#gl,#fx,#pg,#cg,header,#mnu,#ld,.mq,.cta,.tools,.so,#ov,#lb,.lgc{display:none!important}html,body{background:#fff;color:#000}.rv,.as{opacity:1!important;transform:none!important}.cd,.stp div,.stt div{background:none;box-shadow:inset 0 0 0 1px #999;clip-path:none}.hd h2,.nm,.ab q{color:#000}.ab p,.cb p,.sk p,.ld2,.lgs p{color:#333}.hero{min-height:0}}
 </style></head><body class="loading">
@@ -126,9 +127,70 @@ const U={
   'Video Edits':{i:'🎬',type:'video',d:'Cuts, pacing, effects and story.',a:[{t:'Edit Title 01',d:'Short note about this edit',tag:'AMV'},{t:'Edit Title 02',d:'Short note about this edit',tag:'Cinematic'},{t:'Edit Title 03',d:'Short note about this edit',tag:'Short'}]},
   /* Thumbnails: r = shape ('16:9','4:3','1:1','3:4','9:16'), made = 'Handmade' | 'Combo' | 'A.I.', g = kind (Gaming, Music, Review, Other ...) */
   'Thumbnails':{i:'🖼',type:'thumb',d:'Click-worthy covers: handmade, combo and A.I.',a:[
-   {t:'Thumbnail 01',made:'Handmade',g:'Gaming',r:'16:9',img:''},{t:'Thumbnail 02',made:'Combo',g:'Gaming',r:'16:9',img:''},{t:'Thumbnail 03',made:'A.I.',g:'Music',r:'16:9',img:''},{t:'Thumbnail 04',made:'Handmade',g:'Review',r:'16:9',img:''},{t:'Thumbnail 05',made:'Combo',g:'Other',r:'16:9',img:''},
-   {t:'Thumbnail 06',made:'Handmade',g:'Gaming',r:'1:1',img:''},{t:'Thumbnail 07',made:'A.I.',g:'Review',r:'1:1',img:''},
-   {t:'Thumbnail 08',made:'Combo',g:'Gaming',r:'9:16',img:''},{t:'Thumbnail 09',made:'Handmade',g:'Music',r:'9:16',img:''}]},
+   {t:"UnyZERO Schedules web app",made:"A.I.",g:"Review",r:"16:9",img:"assets/thumbs/aithumb_01.jpg"},
+   {t:"Our Donghua Collection",made:"A.I.",g:"Subs",r:"16:9",img:"assets/thumbs/aithumb_02.jpg"},
+   {t:"BTTH Final Fight Movie",made:"A.I.",g:"Subs",r:"16:9",img:"assets/thumbs/aithumb_03.jpg"},
+   {t:"Dragon Soul Donghua",made:"A.I.",g:"Subs",r:"9:16",img:"assets/thumbs/aithumb_04.jpg"},
+   {t:"Curious Tales of a Temple",made:"A.I.",g:"Subs",r:"9:16",img:"assets/thumbs/aithumb_05.jpg"},
+   {t:"BTTH Review Thumbnail - 01",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_02.jpg"},
+   {t:"Tales of Herding Gods Donghua",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_03.jpg"},
+   {t:"BTTH Review Thumbnail - 02",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_04.jpg"},
+   {t:"මල් මිටක් තියන්න",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_05.jpg"},
+   {t:"Dragon Soul Donghua",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_06.jpg"},
+   {t:"Swallowed Star - 01",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_07.jpg"},
+   {t:"Swallowed Star - 02",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_08.jpg"},
+   {t:"Swallowed Star - 03",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_09.jpg"},
+   {t:"Jade Dynasty with Lasowin",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_10.jpg"},
+   {t:"යකාරී - Yakari",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_11.jpg"},
+   {t:"යකාරී - Yakari 02",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_12.jpg"},
+   {t:"තඩියයි කඩියයි",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_13.jpg"},
+   {t:"Theme - What's Dnghua?",made:"Handmade",g:"Review",r:"1:1",img:"assets/thumbs/thumb_14.jpg"},
+   {t:"Amila Dasanayake Motivation",made:"Handmade",g:"Education",r:"16:9",img:"assets/thumbs/thumb_15.jpg"},
+   {t:"Jade Dynasty Generated Song",made:"Handmade",g:"Music",r:"1:1",img:"assets/thumbs/thumb_16.jpg"},
+   {t:"Madushan Neranjan",made:"Handmade",g:"Education",r:"16:9",img:"assets/thumbs/thumb_17.jpg"},
+   {t:"Madushan Neranjan",made:"Handmade",g:"Education",r:"1:1",img:"assets/thumbs/thumb_18.jpg"},
+   {t:"Swallowed Star - 04",made:"Handmade",g:"Subs",r:"16:9",img:"assets/thumbs/thumb_19.jpg"},
+   {t:"Free Fire Thumbnail 01",made:"Handmade",g:"Gaming",r:"16:9",img:"assets/thumbs/thumb_20.jpg"},
+   {t:"Music Thumb 01",made:"Handmade",g:"Music",r:"1:1",img:"assets/thumbs/thumb_21.jpg"},
+   {t:"Chemistry Thumb",made:"Handmade",g:"Education",r:"16:9",img:"assets/thumbs/thumb_22.jpg"},
+   {t:"Maths thumb",made:"Handmade",g:"Education",r:"16:9",img:"assets/thumbs/thumb_23.jpg"},
+   {t:"Spiritual Realm Walker",made:"Handmade",g:"Subs",r:"1:1",img:"assets/thumbs/thumb_24.jpg"},
+   {t:"BTTH Review Thumbnail - 03",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_25.jpg"},
+   {t:"The Great Ruler Review 01",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_26.jpg"},
+   {t:"The Great Ruler Review 02",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_27.jpg"},
+   {t:"Dr.John DOLITTLE",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_28.jpg"},
+   {t:"Sinhala Subs",made:"Handmade",g:"Subs",r:"16:9",img:"assets/thumbs/thumb_29.jpg"},
+   {t:"BTTH Review Thumbnail - 04",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_30.jpg"},
+   {t:"Eclipse of Illusion - OP",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_31.jpg"},
+   {t:"Eclipse of Illusion - ED",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_32.jpg"},
+   {t:"Wealth wand Wonder - OP",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_33.jpg"},
+   {t:"Yao Lao's Theme",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_34.jpg"},
+   {t:"Slay the Gods Donghua",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_35.jpg"},
+   {t:"Tiger x Crane Donghua",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_36.jpg"},
+   {t:"Swallowed Star - 05",made:"Handmade",g:"Review",r:"16:9",img:"assets/thumbs/thumb_37.jpg"},
+   {t:"Phonk x The Great Ruler Edit",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_38.jpg"},
+   {t:"Free Fire Thumbnail 02",made:"Handmade",g:"Gaming",r:"16:9",img:"assets/thumbs/thumb_39.jpg"},
+   {t:"Free Fire Thumbnail 03",made:"Handmade",g:"Gaming",r:"16:9",img:"assets/thumbs/thumb_40.jpg"},
+   {t:"Phonk Thumb 01",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_41.jpg"},
+   {t:"Phonk Thumb 02",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_42.jpg"},
+   {t:"Phonk Thumb 03",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_43.jpg"},
+   {t:"Phonk Thumb 04",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_44.jpg"},
+   {t:"Phonk Thumb 05",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_45.jpg"},
+   {t:"Sinhala Song Thumb 01",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_46.jpg"},
+   {t:"Phonk Thumb 06",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_47.jpg"},
+   {t:"Phonk Thumb 07",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_48.jpg"},
+   {t:"Phonk Thumb 08",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_49.jpg"},
+   {t:"Edited Thumbnail 01",made:"Handmade",g:"Wallpaper",r:"16:9",img:"assets/thumbs/thumb_50.jpg"},
+   {t:"Phonk Thumb 09",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_51.jpg"},
+   {t:"Phonk Thumb 10",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_52.jpg"},
+   {t:"Phonk Thumb 11",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_53.jpg"},
+   {t:"Phonk Thumb 12",made:"Handmade",g:"Music",r:"16:9",img:"assets/thumbs/thumb_54.jpg"},
+   {t:"Edited Thumbnail 02",made:"Handmade",g:"Wallpaper",r:"16:9",img:"assets/thumbs/thumb_55.jpg"},
+   {t:"Create Thumbnail by Coding",made:"Handmade",g:"Subs",r:"16:9",img:"assets/thumbs/thumb_56.jpg"},
+   {t:"Phonk Thumb 13",made:"Handmade",g:"Music",r:"1:1",img:"assets/thumbs/thumb_57.jpg"},
+   {t:"Edited Thumbnail 03",made:"Handmade",g:"Wallpaper",r:"9:16",img:"assets/thumbs/thumb_59.jpg"},
+   {t:"Spiritual Realm Walker",made:"Handmade",g:"Subs",r:"16:9",img:"assets/thumbs/thumb_60.jpg"},
+   {t:"Curious Tales of a Temple Movie",made:"Handmade",g:"Subs",r:"16:9",img:"assets/thumbs/thumb_61.jpg"}]},
   'Web Pages':{i:'🌐',type:'web',d:'Sites built from my ideas with AI.',a:[
    {t:'UnyZERO Schedules',d:'A full study & life planner: calendar, timetable, habits, countdowns. Built from an idea with AI.',tag:'Live app',img:'drive:1AXcQ_WDKmV5JjOzDEVUeGZIzA2tcNotP',shot:'',link:'https://unyzero.github.io/schedules/'},
    {t:'UnyZERO Works',d:'Designed from my profile photo and logo, assembled with AI.',tag:'This Homepage',img:'drive:1mgSCdIpvntLh0lnXv29j6JyWvAWhILcg',shot:'',link:'https://unyzero.github.io'},
@@ -177,7 +239,7 @@ const ov=$('#ov');let LB=[],LI=0;const BK='<button class="tb" data-b>← Back</b
 const push=st=>{history.pushState(st,'');draw(st)};
 addEventListener('popstate',e=>draw(e.state));try{history.replaceState(null,'')}catch(e){}
 const frame=(x,f)=>{const s=src(x.shot)||src(x.img);return `<div class="fr${f?' ff':''}"><div class="fs">${s?`<img src="${s}" alt="${x.t} preview" loading="lazy">`:'<p>Page preview coming soon</p>'}</div></div>`};
-const RO=['16:9','4:3','1:1','3:4','9:16'],GO=['Gaming','Music','Review','Other'];/* shape order, then kind order inside each shape */
+const RO=['16:9','4:3','1:1','3:4','9:16'],GO=['Gaming','Music','Review','Subs','Education','Wallpaper','Other'];/* shape order, then kind order inside each shape */
 function thumbPage(c){const it=c.a.map((x,i)=>({...x,r:RO.includes(x.r)?x.r:'16:9',_i:i})),gi=g=>{const k=GO.indexOf(g);return k<0?GO.length:k};
  it.sort((a,b)=>RO.indexOf(a.r)-RO.indexOf(b.r)||gi(a.g)-gi(b.g)||(gi(a.g)==GO.length?String(a.g).localeCompare(String(b.g)):0)||a._i-b._i);
  LB=[];let h='',cur='';it.forEach((x,n)=>{if(x.r!=cur){if(cur)h+='</div>';h+='<div class="tgrid">';cur=x.r}const s=src(x.img);let lb='';if(s){LB.push({s,x});lb=`data-lb="${LB.length-1}"`}
@@ -185,7 +247,7 @@ function thumbPage(c){const it=c.a.map((x,i)=>({...x,r:RO.includes(x.r)?x.r:'16:
  return h+(cur?'</div>':'')}
 function draw(st){if(!st){ov.classList.remove('o');B.classList.remove('lock');return}
  const c=U.works[st.k],ty=c.type||'cards';let h='';
- if(st.v=='cat'){h=`<div class="oh">${BK}<h2>${c.i} ${st.k}</h2><p>${c.d}</p></div>`;
+ if(st.v=='cat'){h=`<div class="oh">${BK}<h2>${c.i} ${st.k}</h2><p>${c.d}</p></div>`;if(ty=='thumb')h+='<div class="lgd"><span><em class="mk">Handmade</em> Made fully by hand</span><span><em class="mk">Combo</em> Half handmade, half with A.I. help</span><span><em class="mk">A.I.</em> Made mostly by A.I.</span></div>';
   if(ty=='music')h+=`<div class="eq">${Array.from({length:28},()=>`<i style="--d:${(Math.random()*1.2).toFixed(2)}"></i>`).join('')}</div>`;
   LB=[];let j=0;if(ty=='thumb')h+=thumbPage(c);else h+=`<div class="gr">${c.a.map((x,i)=>{const o={};if(ty=='web'){return `<button class="cd rv in" data-w="${i}" data-r="s"><div class="th">${src(x.img)?`<img src="${src(x.img)}" alt="${x.t}" loading="lazy" onerror="this.remove()">`:'<b>WEB</b>'}${x.tag?`<em>${x.tag}</em>`:''}</div><div class="cb"><h3>${x.t}</h3><p>${x.d||''}</p></div></button>`}
    if(ty=='thumb'&&src(x.img)){LB.push(src(x.img));o.lbi=j++}if(ty=='video')o.pl=1;return card(x,i,o)}).join('')}</div>`}
